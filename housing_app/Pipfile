@@ -1,0 +1,32 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+jupyter-book = "==1.0.4.post1"
+ghp-import = "==2.1.0"
+ipykernel = "==6.29.5"
+ipywidgets = "==8.1.5"
+nbformat = "==5.10.4"
+numpy = "==1.26.4"
+pandas = "==2.2.3"
+scipy = "==1.13.1"
+matplotlib = "==3.8.4"
+seaborn = "==0.13.2"
+scikit-learn = "==1.5.2"
+statsmodels = "==0.14.4"
+sympy = "==1.13.3"
+scikit-plot = "==0.3.7"
+xgboost = "==2.1.4"
+lightgbm = "==4.5.0"
+plotly = "==5.24.1"
+bokeh = "==3.6.3"
+requests = "==2.32.3"
+openpyxl = "==3.1.5"
+ucimlrepo = "==0.0.7"
+
+[dev-packages]
+
+[requires]
+python_version = "3.12"

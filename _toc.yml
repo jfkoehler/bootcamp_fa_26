@@ -29,6 +29,7 @@ parts:
       - file: ensemble_learning_lift_gain_b
       - file: unsupervised_learning
       - file: streamlit_og
+      - file: intro_to_pytorch
 
   - caption: Extras
     numbered: true
