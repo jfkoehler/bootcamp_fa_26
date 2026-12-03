@@ -30,6 +30,7 @@ parts:
       - file: unsupervised_learning
       - file: streamlit_og
       - file: intro_to_pytorch
+      - file: text_intro
 
   - caption: Extras
     numbered: true
